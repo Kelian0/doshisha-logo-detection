@@ -8,6 +8,6 @@
 
 ## Results
 
-![Results](results.png)
+![Results](Results.png)
 
 See the notebook for more details
